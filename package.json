@@ -1,0 +1,10 @@
+{
+  "name": "vet35apps",
+  "version": "1.0.0",
+  "private": true,
+  "description": "vet35apps - hub for the study apps (static site + Vercel functions)",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
